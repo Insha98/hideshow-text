@@ -1,0 +1,49 @@
+/* Clean white and blue styling */
+body {
+    font-family: Arial, sans-serif;
+    background-color: #f0f4f8; /* light blue background */
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    height: 100vh;
+    margin: 0;
+}
+
+.container {
+    background-color: white; /* white container */
+    padding: 30px 40px;
+    border-radius: 10px;
+    box-shadow: 0 4px 10px rgba(0, 0, 0, 0.1);
+    text-align: center;
+}
+
+h1 {
+    color: #333;
+}
+
+#text {
+    font-size: 18px;
+    color: #444;
+    margin: 20px 0;
+}
+
+button {
+    background-color: #007BFF; /* blue button */
+    color: white;
+    border: none;
+    padding: 10px 20px;
+    border-radius: 8px;
+    cursor: pointer;
+    font-size: 16px;
+}
+
+button:hover {
+    background-color: #0056b3; /* darker blue on hover */
+}
+
+.note {
+    margin-top: 20px;
+    color: #555;
+    font-style: italic;
+    font-size: 14px;
+}
